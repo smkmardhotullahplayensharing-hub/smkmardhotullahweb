@@ -1,6 +1,9 @@
-import { album } from "../../lib/data";
+import Foto from "../../components/Foto";
+import { getGaleri } from "../../lib/db";
+export const revalidate = 60;
 export const metadata = { title: "Galeri" };
-export default function Galeri() {
-  return (<section className="sec wrap"><h1>Galeri Kegiatan</h1><div className="grid4">{album.map(a => (
-    <div key={a.id}><div className="ph">{a.judul}</div><b>{a.judul}</b><br /><small>{a.jumlah} foto</small></div>))}</div></section>);
+export default async function Galeri() {
+  const galeri = await getGaleri();
+  return (<section className="sec wrap"><h1>Galeri Kegiatan</h1><div className="grid4">{galeri.map((a) => (
+    <div key={a.id}><Foto src={a.foto} label={a.judul} /><small>{a.judul}</small></div>))}</div></section>);
 }

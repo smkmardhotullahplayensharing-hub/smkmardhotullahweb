@@ -2,11 +2,13 @@ import "./globals.css";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import Link from "next/link";
 import Header from "../components/Header";
-import { sekolah as s } from "../lib/data";
+import { getSekolah } from "../lib/db";
 const font = Plus_Jakarta_Sans({ subsets: ["latin"], weight: ["400", "600", "800"] });
-export const metadata = { title: s.nama, description: s.sambutan };
+export const metadata = { title: "Website Sekolah" };
+export const revalidate = 60;
 export const viewport = { width: "device-width", initialScale: 1 };
-export default function RootLayout({ children }) {
+export default async function RootLayout({ children }) {
+  const s = await getSekolah();
   return (
     <html lang="id"><body className={font.className}>
       <Header nama={s.nama} telepon={s.telepon} alamat={s.alamat} />

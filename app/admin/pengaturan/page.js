@@ -1,0 +1,5 @@
+"use client";
+import Kelola from "../../../components/Kelola";
+export default function P() {
+  return <Kelola single tabel="pengaturan" judul="Profil & Pengaturan Sekolah" fields={[{ k: "nama", label: "Nama sekolah" }, { k: "alamat", label: "Alamat" }, { k: "telepon", label: "Telepon" }, { k: "wa", label: "Nomor WhatsApp (awali 62, tanpa +)" }, { k: "email", label: "Email", type: "email" }, { k: "sambutan", label: "Sambutan singkat", type: "textarea" }, { k: "visi", label: "Visi", type: "textarea", baris: 3 }, { k: "misi", label: "Misi (satu baris satu poin)", type: "textarea" }, { k: "sejarah", label: "Sejarah", type: "textarea", baris: 8 }, { k: "siswa", label: "Jumlah siswa", type: "number" }, { k: "guru_staf", label: "Jumlah guru & staf", type: "number" }, { k: "ekskul", label: "Jumlah ekstrakurikuler", type: "number" }, { k: "prestasi", label: "Jumlah prestasi", type: "number" }, { k: "instagram", label: "Link Instagram" }, { k: "facebook", label: "Link Facebook" }, { k: "youtube", label: "Link YouTube" }, { k: "peta", label: "Link peta (Google Maps > Bagikan > Sematkan peta > salin alamat src)" }]} />;
+}

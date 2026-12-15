@@ -25,3 +25,7 @@ a{color:inherit;text-decoration:none}h1,h2,h3{line-height:1.2;margin:0 0 .5em}h1
 .wa{position:fixed;right:16px;bottom:16px;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;font-weight:800;display:grid;place-items:center;box-shadow:0 6px 16px #0004;z-index:30}
 .peta{width:100%;height:320px;border:0;border-radius:22px}.isi p{max-width:68ch}
 a:focus-visible,button:focus-visible{outline:3px solid var(--oren);outline-offset:2px}
+.f label{display:block;font-weight:600;margin-top:14px}.f input,.f select,.f textarea{width:100%;padding:12px;font:inherit;border:1px solid #b9c9c7;border-radius:12px;background:#fff}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid #dbe6e4}
+.btn{border:0;cursor:pointer;font:inherit;font-weight:700}.btn.kecil{padding:6px 14px}.btn.merah{background:#fbd6d6}.btn:disabled{opacity:.5}
+.ph{overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover}
